@@ -1,0 +1,52 @@
+[
+  {
+    "id": "USR-1DGO3N1VN",
+    "username": "Sam",
+    "email": "mehboobmashi068@gmail.com",
+    "password": "sam9090",
+    "age": 19,
+    "refCode": "SAM5683",
+    "referredBy": null,
+    "balance": 100,
+    "affiliateEarnings": 0,
+    "activePackage": "Bronze",
+    "adminUnlockedAffiliate": false,
+    "transactions": [
+      {
+        "id": "TX-7IJC732IQ",
+        "type": "Deposit",
+        "amount": 100,
+        "network": "TRC20",
+        "txId": "TXN999888777",
+        "screenshotUrl": "/uploads/RECEIPT-1782376854040.jpg",
+        "status": "Settled",
+        "date": "2026-06-25T08:40:54.060Z"
+      }
+    ]
+  },
+  {
+    "id": "USR-C7CIRLGGU",
+    "username": "Gill",
+    "email": "mehboobmaseeh123@gmail.com",
+    "password": "Gill9191",
+    "age": 19,
+    "refCode": "GILL4372",
+    "referredBy": "HTTP://LOCALHOST:5173?REF=SAM5683",
+    "balance": 0,
+    "affiliateEarnings": 0,
+    "activePackage": "Free Tier",
+    "adminUnlockedAffiliate": false,
+    "transactions": [
+      {
+        "id": "TX-IHV9FDJTS",
+        "type": "Deposit",
+        "amount": 500,
+        "network": "TRC20",
+        "txId": "TX-7IJC7313Q",
+        "screenshotUrl": "/uploads/RECEIPT-1782386985771.jpg",
+        "status": "Pending Admin Approval",
+        "date": "2026-06-25T11:29:45.810Z"
+      }
+    ]
+  }
+]
